@@ -1,0 +1,5 @@
+name: astrbot_plugin_lol
+desc: 英雄联盟电竞官方数据查询插件（支持查赛程、查战报与选手KDA/BP）
+version: 1.0.0
+author: Developer
+repo: ""

@@ -1,0 +1,23 @@
+services:
+  astrbot:
+    image: soulter/astrbot:latest
+    container_name: astrbot
+    restart: always
+    ports:
+      - "16185:6185"
+      - "16199:6199"
+    volumes:
+      - ./astrbot_data:/AstrBot/data
+    env_file:
+      - .env
+    environment:
+      - TZ=Asia/Shanghai
+
+  napcat:
+    image: ghcr.io/napneko/nodenapcat:latest
+    container_name: napcat
+    restart: always
+    ports:
+      - "16099:6099"
+    environment:
+      - TZ=Asia/Shanghai
